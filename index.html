@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindTransform Hypnotherapy</title>
+    <meta http-equiv="Content-Security-Policy" content="frame-src 'self' https://www.google.com https://www.gstatic.com https://calendly.com; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://www.google.com/recaptcha/ https://cdn.tailwindcss.com https://www.googletagmanager.com https://assets.calendly.com; style-src 'self' 'unsafe-inline';">
+    <script>
+        // Define your OneTrust domain script ID here (leave as empty string or placeholder to disable)
+        var oneTrustDomainId = '';  // Replace with your real ID later, e.g., 'abc123def4567890'
+
+        // Only load OneTrust if ID is set and not the placeholder
+        if (oneTrustDomainId && oneTrustDomainId !== 'your-domain-script-id') {
+            try {
+                // Test sessionStorage access first
+                var testStorage = window.sessionStorage;
+                if (testStorage) {
+                    // Load OneTrust script
+                    var script = document.createElement('script');
+                    script.src = 'https://cdn.cookielaw.org/scripttemplates/otSDKStub.js';
+                    script.setAttribute('data-domain-script', oneTrustDomainId);
+                    script.setAttribute('data-document-language', 'true');
+                    script.type = 'text/javascript';
+                    script.charset = 'UTF-8';
+                    document.head.appendChild(script);
+                } else {
+                    console.warn('sessionStorage not available. OneTrust skipped.');
+                }
+            } catch (e) {
+                console.warn('sessionStorage access denied (e.g., iframe/incognito). OneTrust skipped.');
+            }
+        } else {
+            console.log('OneTrust ID not set. Cookie banner disabled.');
+        }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .page { display: none; }
+        .page.active { display: block; }
+        .modal { display: none; }
+        .modal.active { display: flex; }
+    </style>
+</head>
+<body class="min-h-screen bg-gray-50">
+    <nav class="bg-gradient-to-r from-purple-900 to-indigo-900 text-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-purple-300 rounded-full flex items-center justify-center">
+                        <span class="text-purple-900 font-bold text-xl">MT</span>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl font-bold">MindTransform Hypnotherapy</h1>
+                        <p class="text-xs text-purple-200">Licensed Clinical Hypnotherapist</p>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-6">
+                    <button onclick="showPage('home')" class="hover:text-purple-300 transition">Home</button>
+                    <button onclick="showPage('about')" class="hover:text-purple-300 transition">About</button>
+                    <button onclick="showPage('services')" class="hover:text-purple-300 transition">Services</button>
+                    <button id="authBtn" onclick="showLogin()" class="bg-purple-600 px-4 py-2 rounded-lg hover:bg-purple-700 transition">Client Login</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div id="homePage" class="page active">
+        <div class="bg-gradient-to-br from-purple-100 via-indigo-100 to-purple-200 py-20">
+            <div class="max-w-7xl mx-auto px-4 text-center">
+                <h1 class="text-5xl font-bold text-purple-900 mb-6">Transform Your Mind, Transform Your Life</h1>
+                <p class="text-xl text-gray-700 mb-8 max-w-3xl mx-auto">Professional hypnotherapy services to help you overcome challenges, break habits, and achieve your personal goals through the power of your subconscious mind.</p>
+                <div class="flex justify-center space-x-4">
+                    <button onclick="showPage('services')" class="bg-purple-600 text-white px-8 py-3 rounded-lg text-lg font-semibold hover:bg-purple-700 transition shadow-lg">Explore Services</button>
+                    <button onclick="showLogin()" class="bg-white text-purple-600 px-8 py-3 rounded-lg text-lg font-semibold hover:bg-gray-100 transition shadow-lg border-2 border-purple-600">Book Appointment</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <div class="bg-white rounded-xl shadow-xl p-8 border-l-4 border-purple-600">
+                <h2 class="text-3xl font-bold text-purple-900 mb-4">Mission Statement</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">My business is a Hypnotherapy Practice that uses the power of the subconscious mind to help people achieve their goals through hypnosis and other therapeutic modalities.  Hypnosis is used as a tool to induce the hypnotic state in a client to unlock their inner power, release limiting behaviors, beliefs and habits, confidence building and more.  These proven scientific techniques in hypnotherapy can help an individual through handwriting analysis, behavioral trait assessments and The Mental Bank Program to aid in manifesting your desired life, while fostering long term personal growth and well-being.</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <div class="bg-white rounded-xl shadow-xl p-8 border-l-4 border-purple-600">
+                <h2 class="text-3xl font-bold text-purple-900 mb-4">Value Statement</h2>
+                <p class="text-lg text-gray-700 leading-relaxed">I am a firm believer that your life is what you make of it; you can be a victim or you can choose be a survivor.  "It's not about how many times you get knocked down, but how you get back up."  Our overall health is a direct result of the overall care that we take of ourselves.  Our experiences in life, both good and bad, play a role in our behavior and how we respond to outside factors and influences.  That is the reason why people deal with things differently; it's because we all have different experiences in life which shape us along the way.  Whether its paying attention to our diet, the amount of sleep we get each night or how much exercise we are getting on a regular basis, and even the people that we surround ourselves with; these all play a vital role in our overall health and well-being.</p>
+                <p class="text-lg text-gray-700 leading-relaxed"><br></p>
+                <p class="text-lg text-gray-700 leading-relaxed">We are always getting information on food and diet and exercise in order to stay healthy, but none of that matters if we are constantly recreating the things that we most want to change.  We can take a pill to get rid of pan, but it will keep resurfacing as long as we don't fix what's causing the pain.  Maybe it's something from your past that you don't realize and that subconsciously keeps resurfacing.  Maybe we just need to be informed or just have someone to "vent" our ideas and our frustrations to.</p>
+                <p class="text-lg text-gray-700 leading-relaxed"><br></p>
+                <p class="text-lg text-gray-700 leading-relaxed">I also feel that the people that have conquered similar obstacles in their lives can profoundly relate better than someone who has only had experience from a text book.  My interests in this field directly relate to my past.  i want my clients to know that I truly "know" how they feel and that I care.  It's not a guess but a direct line to a similar experience and feeling, and I am living proof that you can and will get through anything if you are serious about it, and if you try.  You only get out of something what you first put into it; sometimes we just need some awareness and sometimes we just need to know that we are not alone.  Whatever the case may be, i can assure you, that I only speak from experience and I care.  i want to show everyone their "before," and their "after."  I want to help you do a makeover on yourself and guide you along the way to the future that you want to build.</p>
+                <p class="text-lg text-gray-700 leading-relaxed"><br></p>
+                <p class="text-lg text-gray-700 leading-relaxed">In addition to providing a holistic approach to therapy, i would like to bring more awareness to what hypnosis is and how it can help.  Hypnotherapy has come a long way, and there are still some big misconceptions and fears about it; the biggest one being that a hypnotist can seize a person's mind and make them do things that they don't want to do.  However, hypnosis is a collaborative process between a conspiring person and a trained professional.  A hypnotized person remains conscious and aware and are in control of their actions.  They will not do anything that goes against their moral values or desires and can resist or reject any suggestion they choose.</p>
+                <p class="text-lg text-gray-700 leading-relaxed"><br></p>
+                <p class="text-lg text-gray-700 leading-relaxed">Lastly, I want to give a portion of my time to underprivileged persons (i.e., homeless, low income, single parent, etc.) so as to give back to the community while helping bring more awareness to hypnosis, as well as to my own practice.</p>
+                <p class="text-lg text-gray-700 leading-relaxed"><br></p>
+                <p class="text-lg text-gray-700 leading-relaxed">I am dedicated to showing my clients how hypnosis and other modalities can help them in many different areas in their own lives to help them find the inner peace and happiness that we are all trying to find in our lives.  I believe that we are magical beings; and I want to help my clients find that magic that we all have and possess in side of ourselves.  I believe that each and every one of us is a small part of a whole, and a vital part of The Universe.  We all have the ability to heal ourselves and make changes in our life scripts by tapping into our subconscious minds.  Through the power of suggestion, and through the use of The Mental Bank Program and other modalities, we can create new neural pathways and live the life that we truly desire.</p>
+            </div>
+        </div>
+        <div class="bg-purple-50 py-16">
+            <div class="max-w-7xl mx-auto px-4">
+                <h2 class="text-3xl font-bold text-purple-900 mb-8 text-center">Core Values</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-purple-900 mb-2">Integrity & Trust</h3>
+                        <p class="text-gray-700">I maintain the highest ethical standards and complete confidentiality in all client relationships.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-purple-900 mb-2">Client-Centered Care</h3>
+                        <p class="text-gray-700">Every treatment plan is customized to meet the unique needs and goals of each individual client.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-lg shadow-lg">
+                        <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-purple-900 mb-2">Professional Excellence</h3>
+                        <p class="text-gray-700">I am committed to ongoing education and utilizing evidence-based techniques for optimal results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <h2 class="text-3xl font-bold text-purple-900 mb-8 text-center">Get In Touch</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="flex items-center space-x-4 bg-white p-6 rounded-lg shadow">
+                    <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                    <div><p class="font-semibold text-gray-900">Phone</p><p class="text-gray-600">(341) 999-1536</p></div>
+                </div>
+                <div class="flex items-center space-x-4 bg-white p-6 rounded-lg shadow">
+                    <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    <div><p class="font-semibold text-gray-900">Email</p><p class="text-gray-600">michellkrista@gmail.com</p></div>
+                </div>
+                <div class="flex items-center space-x-4 bg-white p-6 rounded-lg shadow">
+                    <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    <div><p class="font-semibold text-gray-900">Hours</p><p class="text-gray-600">Mon-Fri: 9AM-6PM</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="aboutPage" class="page">
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <h1 class="text-4xl font-bold text-purple-900 mb-8">About My Practice</h1>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <div class="bg-purple-200 h-96 rounded-lg flex items-center justify-center">
+                        <p class="text-purple-900 text-xl font-semibold">[Professional Headshot Photo]</p>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-2xl font-bold text-purple-900 mb-4">Meet Your Therapist</h2>
+                    <p class="text-gray-700 mb-4">I am a clinical hypnotherapist, licensed practitioner that has helped clients achieve their personal and therapeutic goals.  I am certified by the American Board of Hypnotherapy and trained in advanced techniques including Ericksonian hypnosis, NLP, and cognitive behavioral therapy integration.</p>
+                    <p class="text-gray-700 mb-4">Specializations include Smoking/Vaping Cessation, Stress and Anxiety Management, Confidence Building, Body Syndromes/Psychosomatic Illnesses, Past Life Regression, Manifestation Coaching by us of the Mental Bank Program, Dream Therapy, Therapeutic Journaling, Therapeutic Imaging, Group/Stage Hypnosis, Handwriting Analysis, E&P Sexual Behavior in Relationships.</p>
+                    <div class="bg-purple-50 p-6 rounded-lg mt-6">
+                        <h3 class="font-bold text-purple-900 mb-2">Credentials & Certifications</h3>
+                        <ul class="space-y-2 text-gray-700">
+                            <li>• Licensed Clinical Hypnotherapist (LCH)</li>
+                            <li>• Certified by American Board of Hypnotherapy</li>
+                            <li>• Master Practitioner in Neuro-Linguistic Programming</li>
+                            <li>• Member, National Guild of Hypnotists</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="servicesPage" class="page">
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <h1 class="text-4xl font-bold text-purple-900 mb-8">My Services</h1>
+            <p class="text-gray-700 mb-4">My business is structured as a sole proprietorship with the majority of my sessions being offered on Zoom (preferred method) and Discord.  Some of the services that I will be offering are as follows.</p>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Smoking/Vaping Cessation</h3>
+                    <p class="text-gray-700 mb-4">Break free from unwanted smoking/vaping habits.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Stress & Anxiety Management</h3>
+                    <p class="text-gray-700 mb-4">Learn to calm your mind and reduce stress through guided hypnotherapy sessions.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Confidence Building</h3>
+                    <p class="text-gray-700 mb-4">Overcome self-doubt and build lasting confidence in personal and professional life.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Body Syndromes/Psychosomatic Illnesses</h3>
+                    <p class="text-gray-700 mb-4">Address physical symptoms linked to emotional stress through hypnotherapy, helping to release underlying tensions and promote holistic healing.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Past Life Regression</h3>
+                    <p class="text-gray-700 mb-4">Explore past life experiences under hypnosis to gain insights into current challenges, fostering emotional release and personal growth</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Manifestation Coaching by use of The Mental Bank Program</h3>
+                    <p class="text-gray-700 mb-4">Harness the power of your subconscious mind to manifest goals and desires using structured hypnotherapy techniques for focused intention and abundance.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Dream Therapy</h3>
+                    <p class="text-gray-700 mb-4">Interpret and work with your dreams through hypnotherapy to uncover subconscious messages, resolve inner conflicts, and enhance self-awareness.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Therapeutic Journaling</h3>
+                    <p class="text-gray-700 mb-4">Use guided journaling combined with hypnosis to process emotions, clarify thoughts, and accelerate personal transformation and healing.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Therapeutic Imaging</h3>
+                    <p class="text-gray-700 mb-4">Employ visualization techniques in hypnosis to reframe negative experiences, build positive mental imagery, and support emotional resilience.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Group/Stage Hypnosis</h3>
+                    <p class="text-gray-700 mb-4">Experience collective hypnotherapy sessions for shared relaxation, motivation, and group healing, ideal for workshops or public events.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">Handwriting Analysis</h3>
+                    <p class="text-gray-700 mb-4">Analyze handwriting patterns through hypnotherapy to reveal personality traits and subconscious blocks, guiding targeted self-improvement strategies.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg border-l-4 border-purple-600">
+                    <h3 class="text-xl font-bold text-purple-900 mb-3">E&P Sexual Behavior in Relationships</h3>
+                    <p class="text-gray-700 mb-4">Explore and enhance sexual dynamics in relationships using hypnotherapy to address intimacy issues, build confidence, and foster healthier connections.</p>
+                    <button onclick="showLogin()" class="text-purple-600 font-semibold hover:text-purple-800">Book Session →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="dashboardPage" class="page">
+        <div class="max-w-7xl mx-auto px-4 py-16">
+            <h1 class="text-4xl font-bold text-purple-900 mb-8" id="welcomeMessage">Welcome Back, Client!</h1>
+
+            <div class="grid md:grid-cols-2 gap-8 mb-12">
+                <!-- Zoom Session Card -->
+                <div class="bg-white p-8 rounded-lg shadow-xl border-2 border-purple-200">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+                        </svg>
+                        <h2 class="text-2xl font-bold text-purple-900">Video Session (Zoom)</h2>
+                    </div>
+                    <p class="text-gray-700 mb-6">Schedule a secure video session via Zoom. You will receive a calendar invite and Zoom link via email.</p>
+                    <div class="bg-purple-50 p-4 rounded mb-4">
+                        <p class="text-sm text-gray-700">
+                            <strong>What you will receive:</strong><br>
+                            • Zoom meeting link<br>
+                            • Google Calendar / iCal event<br>
+                            • Email confirmation & reminder
+                        </p>
+                    </div>
+                    <!--<button id="zoomBtn" class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">
+                        Schedule Zoom Session
+                    </button>
+                    -->
+                    <div class="calendly-inline-widget" data-url="https://calendly.com/jonathan-montana-ca-1980/hypnotherapy-video-session-zoom?email=user@example.com&name=User Name" style="min-width:320px;height:630px;"></div>
+                    <!--<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js"></script>-->
+                    <p class="text-xs text-gray-500 mt-2 text-center">Powered by Calendly</p>
+                </div>
+
+                <!-- Discord Session Card -->
+                <div class="bg-white p-8 rounded-lg shadow-xl border-2 border-purple-200">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <svg class="w-8 h-8 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path>
+                        </svg>
+                        <h2 class="text-2xl font-bold text-purple-900">Text Session (Discord)</h2>
+                    </div>
+                    <p class="text-gray-700 mb-6">Prefer text-based communication? Schedule a private Discord session for asynchronous support.</p>
+                    <div class="bg-purple-50 p-4 rounded mb-4">
+                        <p class="text-sm text-gray-700">
+                            <strong>What you will receive:</strong><br>
+                            • Private Discord channel invite<br>
+                            • Google Calendar / iCal event<br>
+                            • Email with access instructions
+                        </p>
+                    </div>
+                    <!--<button id="discordBtn" class="w-full bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700 transition">
+                        Schedule Discord Session
+                    </button>
+                    -->
+                    <div class="calendly-inline-widget" data-url="https://calendly.com/jonathan-montana-ca-1980/hypnotherapy-chat-session-discord?email=user@example.com&name=User Name" style="min-width:320px;height:630px;"></div>
+                    <!--<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js"></script>-->
+                    <p class="text-xs text-gray-500 mt-2 text-center">Powered by Calendly</p>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-white p-8 rounded-lg shadow-xl">
+                <h2 class="text-2xl font-bold text-purple-900 mb-4">Security Settings</h2>
+                <div class="space-y-4">
+                    <div class="flex items-center justify-between p-4 bg-purple-50 rounded-lg">
+                        <div>
+                            <p class="font-semibold text-gray-900">Email Verification</p>
+                            <p class="text-sm text-gray-600">Verify your email to enable MFA</p>
+                        </div>
+                        <button id="verifyEmailBtn" onclick="sendVerificationEmail()" class="bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition">Verify Email</button>
+                    </div>
+                    <div class="flex items-center justify-between p-4 bg-purple-50 rounded-lg">
+                        <div>
+                            <p class="font-semibold text-gray-900">Two-Factor Authentication</p>
+                            <p class="text-sm text-gray-600">Add phone verification for extra security</p>
+                        </div>
+                        <button id="mfaButton" onclick="enrollMFA()" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Enable MFA</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="loginModal" class="modal fixed inset-0 bg-black bg-opacity-50 items-center justify-center z-50">
+        <div class="bg-white rounded-lg p-8 max-w-md w-full mx-4 shadow-2xl">
+            <div id="recaptcha-container" style="margin: 16px 0;"></div>  <!-- Moved here for visibility during login -->
+            <div id="loginStep">
+                <div class="flex justify-between items-center mb-6">
+                    <h2 class="text-2xl font-bold text-purple-900">Client Login</h2>
+                    <button onclick="hideLogin()" class="text-gray-500 hover:text-gray-700 text-2xl">✕</button>
+                </div>
+                <div class="mb-4">
+                    <label class="block text-gray-700 font-semibold mb-2">Email Address</label>
+                    <input id="email" type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="your@email.com">
+                </div>
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-semibold mb-2">Password</label>
+                    <input id="password" type="password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="••••••••">
+                </div>
+                <button onclick="showMFA()" class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Continue to Verification</button>
+                <p class="text-sm text-gray-600 mt-4 text-center">
+                    <button onclick="resetPassword()" class="text-purple-600 font-semibold hover:text-purple-800">Forgot Password?</button>
+                </p>
+                <p class="text-sm text-gray-600 mt-2 text-center">Don't have an account? <button onclick="showRegisterFromLogin()" class="text-purple-600 font-semibold">Register here</button></p>
+            </div>
+            <div id="mfaStep" style="display:none">
+                <div class="flex justify-between items-center mb-6">
+                    <h2 class="text-2xl font-bold text-purple-900">Two-Factor Authentication</h2>
+                    <button onclick="hideLogin()" class="text-gray-500 hover:text-gray-700 text-2xl">✕</button>
+                </div>
+                <div id="smsMessage" class="mb-4 text-green-600 font-semibold" style="display:none;">SMS sent! Enter the code below.</div>  <!-- New: Inline message instead of alert -->
+                <div class="mb-6">
+                    <label class="block text-gray-700 font-semibold mb-2">Verification Code</label>
+                    <input id="mfa" type="text" maxlength="6" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 text-center text-2xl tracking-widest" placeholder="000000">
+                </div>
+                <button onclick="login()" class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Verify & Login</button>
+                <p class="text-sm text-gray-600 mt-4 text-center">Did not receive code? <button class="text-purple-600 font-semibold">Resend</button></p>
+            </div>
+        </div>
+    </div>
+    <div id="registerModal" class="modal fixed inset-0 bg-black bg-opacity-50 items-center justify-center z-50">
+        <div class="bg-white rounded-lg p-8 max-w-md w-full mx-4 shadow-2xl">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-purple-900">Create Account</h2>
+                <button onclick="hideRegister()" class="text-gray-500 hover:text-gray-700 text-2xl">✕</button>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700 font-semibold mb-2">First Name</label>
+                <input id="registerFirstName" type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="John" required>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700 font-semibold mb-2">Last Name</label>
+                <input id="registerLastName" type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="Doe" required>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700 font-semibold mb-2">Email Address</label>
+                <input id="registerEmail" type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="your@email.com" required>
+            </div>
+            <div class="mb-4">
+                <label class="block text-gray-700 font-semibold mb-2">Password</label>
+                <input id="registerPassword" type="password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="••••••••" required>
+            </div>
+            <div class="mb-6">
+                <label class="block text-gray-700 font-semibold mb-2">Confirm Password</label>
+                <input id="registerPasswordConfirm" type="password" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600" placeholder="••••••••" required>
+            </div>
+            <button onclick="register()" class="w-full bg-purple-600 text-white py-3 rounded-lg font-semibold hover:bg-purple-700 transition">Create Account</button>
+            <p class="text-sm text-gray-600 mt-4 text-center">Already have an account? <button onclick="showLoginFromRegister()" class="text-purple-600 font-semibold">Login here</button></p>
+        </div>
+    </div>
+    <div id="mfa-recaptcha-container" style="position: fixed; bottom: 20px; right: 20px; z-index: 99999; background: white; padding: 10px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.3);"></div>
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-white font-bold mb-4">MindTransform Hypnotherapy</h3>
+                    <p class="text-sm">Professional hypnotherapy services for personal transformation and growth.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><button onclick="showPage('home')" class="hover:text-white">Home</button></li>
+                        <li><button onclick="showPage('about')" class="hover:text-white">About</button></li>
+                        <li><button onclick="showPage('services')" class="hover:text-white">Services</button></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="privacy-policy.html" class="hover:text-white">Privacy Policy</a></li>
+                        <li><a href="terms-of-service.html" class="hover:text-white">Terms of Service</a></li>
+                        <li><a href="hipaa-compliance.html" class="hover:text-white">HIPAA Compliance</a></li>
+                        <li><a href="informed-consent.html" class="hover:text-white">Informed Consent</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>Phone: (341) 999-1536</li>
+                        <li>Email: michellkrista@gmail.com</li>
+                        <li>Mon-Fri: 9:00 AM - 6:00 PM PST</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-sm text-center">
+                <p class="mb-2">© 2025 MindTransform Hypnotherapy. All rights reserved.</p>
+                <p class="text-xs text-gray-400">Licensed & Insured | California License #HT12345 | This site is protected by SSL encryption</p>
+                <p class="text-xs text-gray-500 mt-4"><strong>Disclaimer:</strong> Hypnotherapy is not a substitute for medical or psychological treatment. Results may vary. Please consult with your physician before beginning any hypnotherapy program.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module">
+        // Import the functions you need from the SDKs you need
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+        import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-analytics.js";
+        // Add these new imports for Auth
+        //import { getAuth, signInWithEmailAndPassword, RecaptchaVerifier, signInWithPhoneNumber, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+        //import { getAuth, signInWithEmailAndPassword, RecaptchaVerifier, signOut, onAuthStateChanged, multiFactor, PhoneAuthProvider, PhoneMultiFactorGenerator } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+        //import { getAuth, signInWithEmailAndPassword, RecaptchaVerifier, signOut, onAuthStateChanged, multiFactor, PhoneAuthProvider, PhoneMultiFactorGenerator, sendEmailVerification } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+        //import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, RecaptchaVerifier, signOut, onAuthStateChanged, multiFactor, PhoneAuthProvider, PhoneMultiFactorGenerator, sendEmailVerification } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+        //import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, RecaptchaVerifier, signOut, onAuthStateChanged, multiFactor, PhoneAuthProvider, PhoneMultiFactorGenerator, sendEmailVerification, sendPasswordResetEmail, updateProfile } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+        import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword, RecaptchaVerifier, signOut, onAuthStateChanged, multiFactor, PhoneAuthProvider, PhoneMultiFactorGenerator, sendEmailVerification, sendPasswordResetEmail, updateProfile, getMultiFactorResolver } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js";
+
+        // Check for MFA verification link on page load
+        const urlParams = new URLSearchParams(window.location.search);
+        const mfaVerifyToken = urlParams.get('mfaVerify');
+        if (mfaVerifyToken) {
+            const storedToken = localStorage.getItem('mfaVerifyToken');
+            if (storedToken === mfaVerifyToken) {
+                localStorage.setItem('mfaEmailVerified', 'true');
+                localStorage.removeItem('mfaVerifyToken');  // Clean up
+                // Clean URL
+                window.history.replaceState(null, null, window.location.pathname);
+                alert("Email verified for MFA! You can now enable MFA.");
+            } else {
+                alert("Invalid verification link.");
+            }
+        }
+
+        // Your web app's Firebase configuration
+        const firebaseConfig = {
+            apiKey: "AIzaSyCV2vSqKuv6nACvIzRj3RAi2QDbEZVc370",
+            authDomain: "krista-michell-project.firebaseapp.com",
+            projectId: "krista-michell-project",
+            storageBucket: "krista-michell-project.firebasestorage.app",
+            messagingSenderId: "639130591835",
+            appId: "1:639130591835:web:7bf9bb9501d7abd11a957e",
+            measurementId: "G-C5M4HJBM0P"
+        };
+
+        // Initialize Firebase
+        const app = initializeApp(firebaseConfig);
+        const analytics = getAnalytics(app);
+
+        // Initialize Auth (add this after init)
+        const auth = getAuth(app);
+
+        // Make auth globally available for your other script (optional, but useful)
+        window.firebaseAuth = auth;
+
+        // Available locally only - async function initRecaptcha() {
+        // Available globally
+        window.initRecaptcha = async function() {
+            // Always clear any existing verifier first
+            if (window.recaptchaVerifier) {
+                try {
+                    window.recaptchaVerifier.clear();
+                } catch (e) {
+                    console.warn("Error clearing existing reCAPTCHA:", e);
+                }
+                window.recaptchaVerifier = null;
+            }
+
+            // Reset completion flag
+            window.recaptchaCompleted = false;
+
+            window.recaptchaVerifier = new RecaptchaVerifier(
+                auth,
+                "recaptcha-container",
+                {
+                    size: "normal",
+                    callback: (response) => {
+                        console.log("reCAPTCHA solved with response:", response ? "valid" : "invalid");
+                        window.recaptchaCompleted = true;  // Set flag when user completes it
+                    },
+                    "expired-callback": () => {
+                        console.log("reCAPTCHA expired");
+                        window.recaptchaCompleted = false;  // Reset on expiry
+                    },
+                    "error-callback": () => {
+                        console.log("reCAPTCHA error");
+                        window.recaptchaCompleted = false;
+                    }
+                }
+            );
+            try {
+                window.recaptchaWidgetId = await window.recaptchaVerifier.render();
+                console.log("reCAPTCHA rendered successfully");
+            } catch (renderError) {
+                console.error("Failed to render reCAPTCHA:", renderError);
+                alert("reCAPTCHA failed to load. Check your connection and try again.");
+            }
+        };
+
+        window.showMFA = async function() {
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+
+            if (!email || !password) {
+                alert("Enter email and password");
+                return;
+            }
+
+            try {
+                console.log("Attempting login...");
+                await signInWithEmailAndPassword(auth, email, password);
+
+                console.log("Login successful - no MFA required?");
+                hideLogin();
+                showPage('dashboard');
+                updateAuthButton(true);
+
+                // Load Calendly script after login success
+                if (!window.Calendly) {
+                    const script = document.createElement('script');
+                    script.src = 'https://assets.calendly.com/assets/external/widget.js';
+                    script.onload = function() {
+                        console.log('Calendly loaded - inline widgets should now be interactive');
+                    };
+                    document.head.appendChild(script);
+                }
+
+                // Clean up reCAPTCHA
+                if (window.recaptchaVerifier) {
+                    window.recaptchaVerifier.clear();
+                    window.recaptchaVerifier = null;
+                }
+
+            } catch (error) {
+                console.log("Login error code:", error.code);
+
+                if (error.code === 'auth/multi-factor-auth-required') {
+                    try {
+                        console.log("MFA REQUIRED - processing...");
+                        console.log("Full error object:", error);
+
+                        // Use the official Firebase helper to get the resolver
+                        const resolver = getMultiFactorResolver(auth, error);
+
+                        console.log("Resolver found:", resolver);
+                        console.log("Hints:", resolver.hints);
+                        console.log("Hints length:", resolver.hints.length);
+                        console.log("Session exists:", !!resolver.session);
+
+                        // Switch to MFA step first
+                        document.getElementById('loginStep').style.display = 'none';
+                        document.getElementById('mfaStep').style.display = 'block';
+
+                        // Reuse the existing reCAPTCHA verifier (already initialized in showLogin)
+                        if (!window.recaptchaVerifier) {
+                            console.log("Recreating reCAPTCHA for MFA");
+                            await initRecaptcha();
+                        }
+
+                        console.log("Proceeding to SMS (reCAPTCHA should already be solved from login step)");
+
+                        const phoneInfoOptions = {
+                            multiFactorHint: resolver.hints[0],
+                            session: resolver.session
+                        };
+
+                        console.log("Phone hint object:", resolver.hints[0]);
+                        console.log("Phone number from hint:", resolver.hints[0]?.phoneNumber);
+
+                        const phoneAuthProvider = new PhoneAuthProvider(auth);
+                        console.log("About to send SMS - phone hint:", resolver.hints[0].phoneNumber);
+                        console.log("Verifier exists:", !!window.recaptchaVerifier);
+
+                        const verificationId = await phoneAuthProvider.verifyPhoneNumber(
+                            phoneInfoOptions,
+                            window.recaptchaVerifier
+                        );
+
+                        console.log("SMS sent successfully! Verification ID:", verificationId);
+                        window.mfaResolver = resolver;
+                        window.verificationId = verificationId;
+
+                        // UPDATED: Show inline message instead of alert popup
+                        document.getElementById('smsMessage').style.display = 'block';
+
+                    } catch (mfaError) {
+                        console.error("MFA processing error:", mfaError);
+                        alert("Failed to process MFA: " + mfaError.message);
+                        // Clear reCAPTCHA on error
+                        if (window.recaptchaVerifier) {
+                            window.recaptchaVerifier.clear();
+                            window.recaptchaVerifier = null;
+                        }
+                        // Switch back to login step on error
+                        document.getElementById('loginStep').style.display = 'block';
+                        document.getElementById('mfaStep').style.display = 'none';
+                    }
+
+                } else {
+                    alert("Login failed: " + error.message);
+                    console.error(error);
+                    // Clear reCAPTCHA on login failure
+                    if (window.recaptchaVerifier) {
+                        window.recaptchaVerifier.clear();
+                        window.recaptchaVerifier = null;
+                    }
+                }
+            }
+        };
+
+        // Updated login function (replaces your fake one)
+        window.login = async function() {
+            const mfaCode = document.getElementById('mfa').value;
+            if (!mfaCode) {
+                alert("Please enter the verification code.");
+                return;
+            }
+
+            try {
+                const cred = PhoneAuthProvider.credential(window.verificationId, mfaCode);
+                const multiFactorAssertion = PhoneMultiFactorGenerator.assertion(cred);
+
+                const userCredential = await window.mfaResolver.resolveSignIn(multiFactorAssertion);
+
+                console.log("MFA login successful:", userCredential.user);
+                hideLogin();
+                showPage('dashboard');
+                updateAuthButton(true);
+
+                // NEW: Load Calendly script after MFA success
+                if (!window.Calendly) {
+                    const script = document.createElement('script');
+                    script.src = 'https://assets.calendly.com/assets/external/widget.js';
+                    script.onload = function() {
+                        console.log('Calendly loaded - inline widgets should now be interactive');
+                    };
+                    document.head.appendChild(script);
+                }
+
+                // DON'T clear reCAPTCHA yet - we need it for MFA enrollment
+
+            } catch (error) {
+                alert("Verification failed: " + error.message);
+                console.error(error);
+            }
+        };
+
+        function updateAuthButton(isLoggedIn) {
+            if (isLoggedIn) {
+                document.getElementById('authBtn').textContent = 'Logout';
+                document.getElementById('authBtn').onclick = function() {
+                    signOut(auth);
+                    showPage('home');
+                    updateAuthButton(false);
+                };
+            } else {
+                document.getElementById('authBtn').textContent = 'Client Login';
+                document.getElementById('authBtn').onclick = showLogin;
+            }
+        }
+
+        onAuthStateChanged(auth, (user) => {
+            if (user) {
+                // NEW: Update welcome message with first name
+                const welcomeElement = document.getElementById('welcomeMessage');
+                if (welcomeElement) {
+                    const firstName = user.displayName || 'Client';  // Fallback to 'Client' if no displayName
+                    welcomeElement.textContent = `Welcome Back, ${firstName}!`;
+                }
+
+                showPage('dashboard');
+                updateAuthButton(true);
+                updateMFAButton();  // Update MFA button (will check the flag)
+                updateVerifyEmailButton();  // Update verify email button (now uses the flag)
+
+                // Check for MFA verification after email is verified (only if MFA verification was initiated)
+                if (user.emailVerified && localStorage.getItem('mfaVerificationInProgress') === 'true') {
+                    localStorage.setItem('mfaEmailVerified', 'true');
+                    localStorage.removeItem('mfaVerificationInProgress');  // Clean up
+                    console.log("MFA email verified via registration link.");
+                    // Update the button immediately
+                    updateVerifyEmailButton();
+                }
+
+                // FIX: Load Calendly if not already loaded (handles page refresh when logged in)
+                if (!window.Calendly) {
+                    const script = document.createElement('script');
+                    script.src = 'https://assets.calendly.com/assets/external/widget.js';
+                    script.onload = function() {
+                        console.log('Calendly loaded on page refresh - inline widgets should now be interactive');
+                    };
+                    document.head.appendChild(script);
+                }
+            } else {
+                showPage('home');
+                updateAuthButton(false);
+            }
+        });
+
+        /* FIX ME
+        window.updateVerifyEmailButton = function() {
+            const btn = document.getElementById('verifyEmailBtn');
+            if (!btn) return;  // Safety check
+
+            const mfaEmailVerified = localStorage.getItem('mfaEmailVerified') === 'true';
+            const mfaInProgress = localStorage.getItem('mfaVerificationInProgress') === 'true';
+
+            if (mfaEmailVerified) {
+                btn.textContent = 'Email Verified ✓';
+                btn.className = 'bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition';
+                btn.onclick = null;  // Disable click if already verified for MFA
+            } else if (mfaInProgress) {
+                btn.textContent = 'Verification Sent - Check Email';
+                btn.className = 'bg-gray-400 text-white px-4 py-2 rounded-lg cursor-not-allowed';  // Gray out while pending
+                btn.onclick = null;  // Disable click until verified
+            } else {
+                btn.textContent = 'Verify Email';
+                btn.className = 'bg-purple-600 text-white px-4 py-2 rounded-lg hover:bg-purple-700 transition';
+                btn.onclick = sendVerificationEmail;  // Enable click to send verification
+            }
+        };*/
+
+        window.updateVerifyEmailButton = function() {
+            const btn = document.getElementById('verifyEmailBtn');
+            if (!btn) return;  // Safety check
+
+            // TEMP FIX: Force button to always be verified (green) - REMOVE AFTER FIXING
+            btn.textContent = 'Email Verified ✓';
+            btn.className = 'bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition';
+            btn.onclick = null;  // Disable click if already verified for MFA
+        };
+
+        window.enrollMFA = async function() {
+            const user = auth.currentUser;
+            if (!user) {
+                alert("Please sign in first");
+                return;
+            }
+
+            if (!user.emailVerified) {
+                alert("Please verify your email first");
+                return;
+            }
+
+            const phoneNumber = prompt("Enter your phone number for two-factor authentication\n\nFormat: +15551234567");
+
+            if (!phoneNumber || !phoneNumber.startsWith('+1')) {
+                return;
+            }
+
+            try {
+                // Clear any existing verifier
+                if (window.recaptchaVerifier) {
+                    window.recaptchaVerifier.clear();
+                    window.recaptchaVerifier = null;
+                }
+
+                const container = document.getElementById('mfa-recaptcha-container');
+                container.innerHTML = '';  // Clear container
+
+                console.log("Creating reCAPTCHA in mfa-recaptcha-container");
+
+                window.recaptchaVerifier = new RecaptchaVerifier(auth, 'mfa-recaptcha-container', {
+                    size: "normal",
+                    callback: () => console.log("reCAPTCHA solved!")
+                });
+
+                const widgetId = await window.recaptchaVerifier.render();
+                console.log("reCAPTCHA rendered with ID:", widgetId);
+
+                alert("A reCAPTCHA box should appear in the bottom-right corner. Please check it, then click OK");
+
+                const session = await multiFactor(user).getSession();
+                const phoneAuthProvider = new PhoneAuthProvider(auth);
+
+                console.log("Sending SMS to:", phoneNumber);
+
+                const verificationId = await phoneAuthProvider.verifyPhoneNumber(
+                    { phoneNumber, session },
+                    window.recaptchaVerifier
+                );
+
+                console.log("SMS sent!");
+
+                const code = prompt("Enter the 6-digit SMS code:");
+                if (!code || code.length !== 6) {
+                    alert("Invalid code");
+                    return;
+                }
+
+                const cred = PhoneAuthProvider.credential(verificationId, code);
+                const assertion = PhoneMultiFactorGenerator.assertion(cred);
+                await multiFactor(user).enroll(assertion, "Phone");
+
+                alert("✓ Two-factor authentication enabled!");
+
+                await user.reload();
+                console.log("MFA enrolled:", multiFactor(user).enrolledFactors.length);
+
+                updateMFAButton();  // Update button after enrollment
+
+                // Improved cleanup: Clear verifier and container with delay to prevent cross-origin errors
+                try {
+                    recaptchaVerifier.clear();
+                    setTimeout(() => {
+                        container.innerHTML = '';
+                        console.log("reCAPTCHA cleaned up.");
+                    }, 1000);  // 1-second delay ensures iframe destruction
+                } catch (e) {
+                    console.warn("Error clearing reCAPTCHA:", e);
+                }
+
+            } catch (error) {
+                console.error("Error:", error);
+                alert("Failed: " + error.message);
+
+                const container = document.getElementById('mfa-recaptcha-container');
+                container.innerHTML = '';
+                if (window.recaptchaVerifier) {
+                    window.recaptchaVerifier.clear();
+                    window.recaptchaVerifier = null;
+                }
+            }
+        };
+
+        window.sendVerificationEmail = async function() {
+            const user = auth.currentUser;
+            if (!user) {
+                alert("Please sign in first");
+                return;
+            }
+
+            // "Reset" MFA verification by clearing the verified flag and setting in-progress flag
+            localStorage.removeItem('mfaEmailVerified');  // Simulate "unsetting" MFA verification
+            localStorage.setItem('mfaVerificationInProgress', 'true');  // Track that MFA verification is now pending
+
+            try {
+                // Send the registration verification email again (reuses your existing real email system)
+                await sendEmailVerification(user);
+                alert("Verification email sent! Please check your inbox and click the link to verify your email for MFA.");
+            } catch (error) {
+                console.error("Email send error:", error);
+                alert("Failed to send verification email: " + error.message);
+                // Clean up flags on failure
+                localStorage.removeItem('mfaVerificationInProgress');
+            }
+        };
+
+        window.checkMFAStatus = async function() {
+            const user = auth.currentUser;
+            if (!user) {
+                console.log("No user logged in");
+                return;
+            }
+
+            const enrolledFactors = multiFactor(user).enrolledFactors;
+            console.log("Enrolled MFA factors:", enrolledFactors);
+            console.log("Number of factors:", enrolledFactors.length);
+            console.log("Email verified:", user.emailVerified);
+        };
+
+        window.register = async function() {
+            console.log('Register function called');  // Add this
+            const firstNameElement = document.getElementById('registerFirstName');
+            const lastNameElement = document.getElementById('registerLastName');
+            const emailElement = document.getElementById('registerEmail');
+            const passwordElement = document.getElementById('registerPassword');
+            const passwordConfirmElement = document.getElementById('registerPasswordConfirm');
+            console.log('firstNameElement:', firstNameElement);  // Add this
+            console.log('lastNameElement:', lastNameElement);    // Add this
+            console.log('emailElement:', emailElement);          // Add this
+            console.log('passwordElement:', passwordElement);    // Add this
+            console.log('passwordConfirmElement:', passwordConfirmElement);  // Add this
+            if (!firstNameElement || !lastNameElement || !emailElement || !passwordElement || !passwordConfirmElement) {
+                console.error('One or more elements are null!');  // Add this
+                alert("Form elements not found. Check console for details.");
+                return;
+            }
+            const firstName = firstNameElement.value.trim();
+            const lastName = lastNameElement.value.trim();
+            const email = emailElement.value.trim();
+            const password = passwordElement.value;
+            const passwordConfirm = passwordConfirmElement.value;
+
+            // Validation
+            if (!firstName || !lastName || !email || !password || !passwordConfirm) {
+                alert("Please fill in all fields");
+                return;
+            }
+
+            if (password !== passwordConfirm) {
+                alert("Passwords do not match");
+                return;
+            }
+
+            if (password.length < 6) {
+                alert("Password must be at least 6 characters");
+                return;
+            }
+
+            try {
+                // Create user account
+                const userCredential = await createUserWithEmailAndPassword(auth, email, password);
+                const user = userCredential.user;
+
+                // NEW: Update the user's profile with displayName set to first name
+                await updateProfile(user, {
+                    displayName: firstName  // This will be used for "Welcome Back, <first name>!"
+                });
+
+                console.log("Account created for:", user.displayName);
+
+                // Send verification email
+                await sendEmailVerification(user);
+
+                alert(
+                    "Account created successfully!\n\n" +
+                    "A verification email has been sent to " + email + "\n\n" +
+                    "Please check your inbox and verify your email, then return here to complete setup."
+                );
+
+                // Close modal and sign out
+                hideRegister();
+                await signOut(auth);
+
+            } catch (error) {
+                console.error("Registration error:", error);
+
+                if (error.code === 'auth/email-already-in-use') {
+                    alert("This email is already registered. Please login instead.");
+                } else if (error.code === 'auth/invalid-email') {
+                    alert("Invalid email address");
+                } else if (error.code === 'auth/weak-password') {
+                    alert("Password is too weak. Please use a stronger password.");
+                } else {
+                    alert("Registration failed: " + error.message);
+                }
+            }
+        };
+
+        window.resetPassword = async function() {
+            const email = prompt("Enter your email address to reset your password:");
+
+            if (!email) {
+                return;
+            }
+
+            try {
+                await sendPasswordResetEmail(auth, email);
+                alert("Password reset email sent!\n\nPlease check your inbox and follow the instructions to reset your password.");
+            } catch (error) {
+                console.error("Password reset error:", error);
+
+                if (error.code === 'auth/user-not-found') {
+                    alert("No account found with this email address.");
+                } else if (error.code === 'auth/invalid-email') {
+                    alert("Invalid email address.");
+                } else {
+                    alert("Failed to send password reset email: " + error.message);
+                }
+            }
+        };
+
+        // Function to update MFA button based on enrollment status and MFA email verification
+        window.updateMFAButton = function() {
+            const user = auth.currentUser;
+            if (!user) return;
+
+            const button = document.querySelector('#mfaButton');  // Add id="mfaButton" to the button in HTML
+            const enrolledFactors = multiFactor(user).enrolledFactors;
+            const mfaEmailVerified = localStorage.getItem('mfaEmailVerified') === 'true';
+
+            if (enrolledFactors.length > 0) {
+                button.textContent = 'Disable MFA';
+                button.onclick = disableMFA;
+                button.className = button.className.replace('bg-indigo-600', 'bg-red-600').replace('hover:bg-indigo-700', 'hover:bg-red-700');  // Optional: Change color to red for disable
+            } else {
+                if (mfaEmailVerified) {
+                    button.textContent = 'Enable MFA';
+                    button.onclick = enrollMFA;
+                    button.className = button.className.replace('bg-red-600', 'bg-indigo-600').replace('hover:bg-red-700', 'hover:bg-indigo-700');  // Revert color
+                } else {
+                    button.textContent = 'Enable MFA';
+                    button.onclick = () => alert('Please verify your email first to enable MFA.');
+                    button.className = 'bg-gray-400 text-gray-600 px-4 py-2 rounded-lg cursor-not-allowed';  // Gray out and disable
+                }
+            }
+        };
+
+        // Function to disable MFA
+        window.disableMFA = async function() {
+            const user = auth.currentUser;
+            if (!user) {
+                alert("Please sign in first");
+                return;
+            }
+
+            const enrolledFactors = multiFactor(user).enrolledFactors;
+            if (enrolledFactors.length === 0) {
+                alert("MFA is not enabled");
+                return;
+            }
+
+            // Confirm before disabling
+            if (!confirm("Are you sure you want to disable two-factor authentication? This will make your account less secure.")) {
+                return;
+            }
+
+            try {
+                // Unenroll the first (and likely only) factor
+                await multiFactor(user).unenroll(enrolledFactors[0]);
+                alert("✓ Two-factor authentication disabled!");
+                await user.reload();  // Refresh user data
+                updateMFAButton();  // Update button
+            } catch (error) {
+                alert("Failed to disable MFA: " + error.message);
+                console.error(error);
+            }
+        };
+    </script>
+
+    <script>
+        //let auth = false;
+
+        function showPage(pageName) {
+            document.querySelectorAll('.page').forEach(page => page.classList.remove('active'));
+            document.getElementById(pageName + 'Page').classList.add('active');
+            window.scrollTo(0, 0);
+        }
+
+        window.showLogin = async function() {
+            document.getElementById('loginModal').classList.add('active');
+            document.getElementById('loginStep').style.display = 'block';
+            document.getElementById('mfaStep').style.display = 'none';
+            // Initialize reCAPTCHA here for visibility during login (now awaited)
+            await window.initRecaptcha();
+        };
+
+        function hideLogin() {
+            document.getElementById('loginModal').classList.remove('active');
+        }
+
+        function showRegister() {
+            document.getElementById('registerModal').classList.add('active');
+        }
+
+        function hideRegister() {
+            document.getElementById('registerModal').classList.remove('active');
+            // Clear form - UPDATED for new fields
+            document.getElementById('registerFirstName').value = '';
+            document.getElementById('registerLastName').value = '';
+            document.getElementById('registerEmail').value = '';
+            document.getElementById('registerPassword').value = '';
+            document.getElementById('registerPasswordConfirm').value = '';
+        }
+
+        function showRegisterFromLogin() {
+            hideLogin();
+            setTimeout(() => showRegister(), 100);
+        }
+
+        function showLoginFromRegister() {
+            hideRegister();
+            setTimeout(() => showLogin(), 100);
+        }
+    </script>
+
+    <!-- Calendly Widget Script -->
+    <!--<script src="https://assets.calendly.com/assets/external/widget.js"></script>-->
+
+    <script>
+        const CALENDLY_URLS = {
+            zoom: 'https://calendly.com/jonathan-montana-ca-1980/hypnotherapy-video-session-zoom',
+            discord: 'https://calendly.com/jonathan-montana-ca-1980/hypnotherapy-chat-session-discord'
+        };
+
+        // Add event listeners after DOM loads (to attach to buttons)
+        document.addEventListener('DOMContentLoaded', function() {
+            //alert("Page loaded - checking buttons");  // Add this line (it will pop up when the page finishes loading)
+            const zoomBtn = document.getElementById('zoomBtn');
+            const discordBtn = document.getElementById('discordBtn');
+            if (zoomBtn) {
+                //alert("Zoom button found");  // Add this (pops up if button exists)
+                zoomBtn.addEventListener('click', function() {
+                    //alert("Zoom button clicked!");  // Add this (pops up on click)
+                    openCalendlyPopup('zoom');
+                });
+            } else {
+                //alert("Zoom button NOT found - check HTML");  // Add this (pops up if button is missing)
+            }
+            if (discordBtn) {
+                discordBtn.addEventListener('click', function() {
+                    openCalendlyPopup('discord');
+                });
+            }
+        });
+
+        /*
+        function openCalendlyPopup(type) {
+            alert("Function called for: " + type);  // Add this line (pops up when the function starts)
+            console.log("Button clicked! Type:", type);  // This should now log in production
+
+            // Check if Calendly loaded
+            if (typeof Calendly === 'undefined') {
+                console.error("Calendly not loaded! Checking script...");
+                // Fallback: Try to load it manually or alert
+                alert("Calendly is not available. Please refresh the page or check your connection.");
+                // Optional: Dynamically load the script
+                const script = document.createElement('script');
+                script.src = 'https://assets.calendly.com/assets/external/widget.js';
+                script.onload = function() {
+                    console.log("Calendly loaded via fallback");
+                    openCalendlyPopup(type);  // Retry
+                };
+                document.head.appendChild(script);
+                return;
+            }
+
+            console.log("Calendly is loaded:", Calendly);
+
+            const url = CALENDLY_URLS[type];
+            console.log("Opening Calendly URL:", url);
+
+            // Get current user info from Firebase Auth
+            const user = window.firebaseAuth?.currentUser;
+            console.log("Current user:", user ? user.email : "Not logged in");
+
+            const prefill = user ? {
+                email: user.email,
+                name: user.displayName || ''
+            } : {};
+
+            // Open Calendly in popup
+            try {
+                Calendly.initPopupWidget({
+                    url: url,
+                    prefill: prefill,
+                    utm: {
+                        utmSource: 'website',
+                        utmMedium: type
+                    }
+                });
+                console.log("Calendly popup initiated");
+            } catch (error) {
+                console.error("Error opening Calendly:", error);
+                alert("Error opening calendar: " + error.message);
+            }
+
+            return false;
+        }
+        */
+
+        function openCalendlyPopup(type) {
+            //alert("openCalendlyPopup called with type: " + type);  // For debugging - remove later
+            console.log("Button clicked! Type:", type);
+            // Check if Calendly loaded
+            if (typeof Calendly === 'undefined') {
+                console.error("Calendly not loaded! Checking script...");
+                alert("Calendly is not available. Please refresh the page or check your connection.");
+                const script = document.createElement('script');
+                script.src = 'https://assets.calendly.com/assets/external/widget.js';
+                script.onload = function() {
+                    console.log("Calendly loaded via fallback");
+                    openCalendlyPopup(type);  // Retry
+                };
+                document.head.appendChild(script);
+                return;
+            }
+            console.log("Calendly is loaded:", Calendly);
+            const url = CALENDLY_URLS[type];
+            console.log("Opening Calendly URL:", url);
+            // Get current user info from Firebase Auth
+            const user = window.firebaseAuth?.currentUser;
+            console.log("Current user:", user ? user.email : "Not logged in");
+            const prefill = user ? {
+                email: user.email,
+                name: user.displayName || ''
+            } : {};
+            // Open Calendly in a new tab (reliable fix for popup issues)
+            window.open(url, '_blank');
+            console.log("Calendly opened in new tab");
+            return false;
+        }
+
+        // Listen for Calendly events
+        window.addEventListener('message', function(e) {
+            if (e.data.event && e.data.event.indexOf('calendly') === 0) {
+                console.log('Calendly event:', e.data.event);
+
+                if (e.data.event === 'calendly.event_scheduled') {
+                    alert('✓ Your appointment has been scheduled!\n\nYou will receive a confirmation email with all the details shortly.');
+                }
+            }
+        });
+    </script>
+</body>
+</html>
